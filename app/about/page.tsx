@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { IMAGES } from "../lib/images";
 
 export default function AboutPage() {
   return (
@@ -22,7 +23,7 @@ export default function AboutPage() {
       <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 pb-16 md:pb-24">
         <div className="aspect-[16/9] w-full bg-surface-container overflow-hidden">
           <img
-            src="https://lh3.googleusercontent.com/aida/ALJJyrBr6WFfVkQaFRmsaHKw1hmQgCUALZdV1aKCTyqz2KR9giXO0cLoCbKvnWfo3dcW7B2XJFIf09Cq6RCHd8g9_DOwOqBFO3E18tgg9sNalaqVfBetLyCmaRCQGM5dFh5ZIfEC5Ba0s68huY7-CwXRTysh14jGFwJsBRcnU3TtmKZoilyXQwz3DYtEKlts4PcVtxUDzeJ_i3O_aKxGupbHt_5NGHEVO8caSO1KTUPnGC7BORI4b6zEZA"
+            src={IMAGES.aboutStudio}
             alt="LUNDE architectural furniture design studio and showroom"
             className="w-full h-full object-cover"
           />
@@ -68,7 +69,7 @@ export default function AboutPage() {
       <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         <div className="lg:col-span-6 aspect-[3/4] bg-surface-container overflow-hidden">
           <img
-            src="https://lh3.googleusercontent.com/aida/ALJJyrBeYG5a6jAfb_HmInaKL4HoPaDvV_wpsDhmyH1yyHeDH_uvycakb4_w3NLWJPTfB3dBn354vNOgQdKB_TIPuO3d2RSEURnOZ_hkKBiMgF15qfXyktV6YmtwbKkUJiTCC9JdwIevSZAJqr1TdKR1c4_3dUIiSbOh_v0WeXj0P_JnHFwNJP7DB-NPPR2zTovS8X3D35eM0_JhKjKfDiB3xAKEzQxnFxWz2bBCl9Gi_6OtWg4Z2sc2qnMixQ"
+            src={IMAGES.editorialSplit}
             alt="Natural oak and linen interior composition"
             className="w-full h-full object-cover"
           />

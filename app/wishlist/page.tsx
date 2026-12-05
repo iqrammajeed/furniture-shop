@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { useStore } from "../components/StoreProvider";
+import { IMAGES } from "../lib/images";
 
 interface WishlistItem {
   id: string;
@@ -20,8 +21,7 @@ const initialWishlist: WishlistItem[] = [
     status: "In Stock · Ready to Ship",
     inStock: true,
     price: "₹34,999",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBoe--HIcZSBCP_EDhl9Hae9lS1ceAxWs9kSKIkA6oxtNuEEbZKCjeim0CCxK4UUO3uk3WpsdUrvrngbZ9xJBPY_3dc4XNBbxJE7kXp8dTHEMybq3CKrEeg2brw2Zx0whrTcVs2GVM3uKikQWpsFJu_jrmCHd0T3uwJBwQn0w0g-rDFVMFImx6kQRhkhZu9L1Z22xJ86ydNlpUR18c5be1yr8XP8bHyhl7zHZ-Tp9B73cjmHU28ovH5roM",
+    image: IMAGES.formaChair,
   },
   {
     id: "atelier-dining-table",
@@ -29,8 +29,7 @@ const initialWishlist: WishlistItem[] = [
     status: "Made to Order · 3–4 Weeks",
     inStock: false,
     price: "₹65,000",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrD9mwzK62rMDLjpLdviyu780OtrqSe94yLj9nSRBanlGSPa2WQGmzBARzfRh7LkNRUD8qgSRAP_9qiFHqRHRk7QV3PWrAuKC3PhYN2I-8ji4Rb7PGlZu_ICXz0lcgpjoM1utJVoN_einSm4h7VBNQeQBfuzE1hx6eP50rgNpx6xw3EPAlslSm-DIWV1LVh5BdJa0V--S3gOMfm6bs9DzifqeoYhV26WMZSCuVsSFefSAjCbbFcNP53rkchieFg",
+    image: IMAGES.atelierDiningTable,
   },
   {
     id: "sora-brass-lamp",
@@ -38,8 +37,7 @@ const initialWishlist: WishlistItem[] = [
     status: "In Stock · Ready to Ship",
     inStock: true,
     price: "₹14,900",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBYg5k52DMisqCSLg1oV4uyWTGaIojG5o2xN86vZr4fs_JjWZbUbPflG9XaHkMevpyeCZW4FsPR6z7qDpZhZ15oe_2b5SI_1z-pC8Ggl7_Ernsaw7qYOSATsmF738mRTgI7-uKPbBXCnKW20TwcRKJxfrnZbDDPBSOCam-GqLM0kDjPRAM-49as_do5XcEbI-hY_BEd2FH_LGtBZetcZ3gvp07pj3pnM0m1hXQBvFlGqTVIYCK6SwOr",
+    image: IMAGES.soraFloorLamp,
   },
 ];
 

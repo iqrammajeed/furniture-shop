@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { useStore } from "../../components/StoreProvider";
+import { IMAGES } from "../../lib/images";
 
 const products = [
   {
@@ -10,48 +11,42 @@ const products = [
     price: "₹89,999",
     originalPrice: null,
     badge: "Bestseller",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrDVM02faw4q-EdNC4k3rsg9iKXBsQgR0vhgpsXhy05OTBKycWsvwuMJxs7s-_izM6yWfS1o25DdGpGxpbpr1Ss84wOzRBAu-4Z3ym3bv7p7RD2BcHsp6I8toPpe48B6t3FX4Hm-pYULS2TiWDkUDdLfoaUD312aJ7L5Xmll-KCWmQsbLrRUjuPl48dpWakikKG4xRJOvT2IxnInrarafJ6rkOm2t8FHkaoyyp-gOsMPKnZAaB4osH8",
+    image: IMAGES.osloSofa,
   },
   {
     name: "Forma Lounge Chair",
     price: "₹34,999",
     originalPrice: "₹39,500",
     badge: "New Arrival",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBoe--HIcZSBCP_EDhl9Hae9lS1ceAxWs9kSKIkA6oxtNuEEbZKCjeim0CCxK4UUO3uk3WpsdUrvrngbZ9xJBPY_3dc4XNBbxJE7kXp8dTHEMybq3CKrEeg2brw2Zx0whrTcVs2GVM3uKikQWpsFJu_jrmCHd0T3uwJBwQn0w0g-rDFVMFImx6kQRhkhZu9L1Z22xJ86ydNlpUR18c5be1yr8XP8bHyhl7zHZ-Tp9B73cjmHU28ovH5roM",
+    image: IMAGES.formaChair,
   },
   {
     name: "Arc Oak Coffee Table",
     price: "₹18,500",
     originalPrice: null,
     badge: null,
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBxJ1QB3yX1PHTgHtBGOxx170ks9ClY6nN_aKKqkAnP5ZmTGRmYMWek2PWmUhoLj-3BEpTqrGT5w1bd4J_P96-q6OhrVaZaq8x6m1VoERjaQLGcdiLI0tgSZ_VaEOUH0aVzgWQUaAogmSFYOXxI0JXsFhTr1OsWUkzOctCOgr2I0q3rt5fx5yaxIr-OxJaz9pG5EkAW-Hc59EF8PX6fiH74xdP_fh3fGdPRr6Zz8WKwL7tugmq9wWQM",
+    image: IMAGES.arcCoffeeTable,
   },
   {
     name: "Kubo Oak Sideboard",
     price: "₹54,000",
     originalPrice: null,
     badge: "Bestseller",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrD8xeyvpKqhcRLY55kUKOC8E4I9GOEUvw0okIROiH9RLhogSrROu0AqBeeEdWKAx7SQwW2K3BCCJjAOwICK1enzgpVHq8_1HvVAf2yzTF7j1UPp5yDKUdJ4RJWMJRNti1DCSKr0rddMy7O6rqYoh7Njvd2_9nGP8BulY74Szi9m2eC-uteiVkfwIMFcyRhLy7F32I_u7ehzXpS11OHgat8tXW_EqE46wfACOc-tDYfkMnwL052TKtaoQMHPUqE",
+    image: IMAGES.kuboSideboard,
   },
   {
     name: "Sora Brass Floor Lamp",
     price: "₹14,900",
     originalPrice: "₹17,500",
     badge: null,
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBYg5k52DMisqCSLg1oV4uyWTGaIojG5o2xN86vZr4fs_JjWZbUbPflG9XaHkMevpyeCZW4FsPR6z7qDpZhZ15oe_2b5SI_1z-pC8Ggl7_Ernsaw7qYOSATsmF738mRTgI7-uKPbBXCnKW20TwcRKJxfrnZbDDPBSOCam-GqLM0kDjPRAM-49as_do5XcEbI-hY_BEd2FH_LGtBZetcZ3gvp07pj3pnM0m1hXQBvFlGqTVIYCK6SwOr",
+    image: IMAGES.soraFloorLamp,
   },
   {
     name: "Oslo Bouclé Ottoman",
     price: "₹22,500",
     originalPrice: null,
     badge: "New Arrival",
-    image:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBlcONvWIZJqETJWvLO9wLGwYOuVATi69ZdhfoAHU5SamMr6YUg8JBUAb2bvNGzOpt6_NvgTfJayAoSxAIKU00vN8TMnWToGm7y376yCKMAUTRoSSi3uAirv76qhC3LmvkhVg6wmRJLzLZz68x3WnaX-NzlFLsMs-uiAsH0RVQOyWjYg7sCXurckmegdYFQXb5YEH5rYmuhGfgF-Kpj3EsZaEAjkGY4id9DeeWFQ2DJsy8dmzdjPb1JrQ8LjTRi",
+    image: IMAGES.osloOttoman,
   },
 ];
 
@@ -251,7 +246,7 @@ export default function LivingRoomCollectionPage() {
           </div>
           <div className="lg:col-span-6 aspect-[16/9] lg:aspect-auto lg:min-h-[340px] bg-surface-container overflow-hidden">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrANfAWgj3Dhtp5RkcT66rBTpJsVh1SoBPh9AnYg9Vr1WL3HB8CpxTSWQND4bn4P46jUI1jQ4DRLH7m8-d2wOA02HQvSFeQ_rcQH-GUMF5bu0S08OF60MurH_o6HVh-55LrJOTsi3wlICgfFk4h0e3xYrUhScoYpqYqIgznBpHWpooarnixryhNBvjOfrDUpeuS0LNxmDer0KJWV7z0C5Oq1DUyGtG7HbchISBMFhEeH1_-G"
+              src={IMAGES.catSofas}
               alt="Living Room Collection editorial interior"
               className="w-full h-full object-cover"
             />

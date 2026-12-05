@@ -3,22 +3,23 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { useStore } from "../../components/StoreProvider";
+import { IMAGES } from "../../lib/images";
 
 const galleryImages = [
   {
-    src: "https://lh3.googleusercontent.com/aida/ALJJyrDVM02faw4q-EdNC4k3rsg9iKXBsQgR0vhgpsXhy05OTBKycWsvwuMJxs7s-_izM6yWfS1o25DdGpGxpbpr1Ss84wOzRBAu-4Z3ym3bv7p7RD2BcHsp6I8toPpe48B6t3FX4Hm-pYULS2TiWDkUDdLfoaUD312aJ7L5Xmll-KCWmQsbLrRUjuPl48dpWakikKG4xRJOvT2IxnInrarafJ6rkOm2t8FHkaoyyp-gOsMPKnZAaB4osH8",
+    src: IMAGES.osloSofa,
     alt: "Front studio view",
   },
   {
-    src: "https://lh3.googleusercontent.com/aida/ALJJyrCOjZN5chSTHrFsqZVI7DJFBNaqPDQ_RO46Krd9TFA5c8T04uq3flFuauUFcmOuSIwSCKZFuw_Cz5tqiJLHlpNa9xniK5R8TkRmOZ7k3vHWp25oQGEXiPx-zfZ-euSuP0TJCCdn0aCIzsNYDyYGFEEQ9p78NEpUtazH8FFkvcBpXDbviioyiA64XS5YDdEDPhrQV5V3S7fOznmniXeaQm7TjZbl8C8Zsbnfdc5QhmiayBp-LjAxkybSWfg",
+    src: IMAGES.heroLivingRoom,
     alt: "In living room lifestyle view",
   },
   {
-    src: "https://lh3.googleusercontent.com/aida/ALJJyrBlcONvWIZJqETJWvLO9wLGwYOuVATi69ZdhfoAHU5SamMr6YUg8JBUAb2bvNGzOpt6_NvgTfJayAoSxAIKU00vN8TMnWToGm7y376yCKMAUTRoSSi3uAirv76qhC3LmvkhVg6wmRJLzLZz68x3WnaX-NzlFLsMs-uiAsH0RVQOyWjYg7sCXurckmegdYFQXb5YEH5rYmuhGfgF-Kpj3EsZaEAjkGY4id9DeeWFQ2DJsy8dmzdjPb1JrQ8LjTRi",
+    src: IMAGES.osloOttoman,
     alt: "Bouclé fabric and oak joinery detail",
   },
   {
-    src: "https://lh3.googleusercontent.com/aida/ALJJyrANfAWgj3Dhtp5RkcT66rBTpJsVh1SoBPh9AnYg9Vr1WL3HB8CpxTSWQND4bn4P46jUI1jQ4DRLH7m8-d2wOA02HQvSFeQ_rcQH-GUMF5bu0S08OF60MurH_o6HVh-55LrJOTsi3wlICgfFk4h0e3xYrUhScoYpqYqIgznBpHWpooarnixryhNBvjOfrDUpeuS0LNxmDer0KJWV7z0C5Oq1DUyGtG7HbchISBMFhEeH1_-G",
+    src: IMAGES.catSofas,
     alt: "Side angle configuration",
   },
 ];
@@ -371,7 +372,7 @@ export default function OsloModularSofaPage() {
             <Link href="/products/oslo-modular-sofa" className="group flex flex-col gap-3">
               <div className="aspect-[3/4] bg-surface-container overflow-hidden">
                 <img
-                  src="https://lh3.googleusercontent.com/aida/ALJJyrBxJ1QB3yX1PHTgHtBGOxx170ks9ClY6nN_aKKqkAnP5ZmTGRmYMWek2PWmUhoLj-3BEpTqrGT5w1bd4J_P96-q6OhrVaZaq8x6m1VoERjaQLGcdiLI0tgSZ_VaEOUH0aVzgWQUaAogmSFYOXxI0JXsFhTr1OsWUkzOctCOgr2I0q3rt5fx5yaxIr-OxJaz9pG5EkAW-Hc59EF8PX6fiH74xdP_fh3fGdPRr6Zz8WKwL7tugmq9wWQM"
+                  src={IMAGES.arcCoffeeTable}
                   alt="Arc Oak Coffee Table"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom"
                 />
@@ -388,7 +389,7 @@ export default function OsloModularSofaPage() {
             <Link href="/products/oslo-modular-sofa" className="group flex flex-col gap-3">
               <div className="aspect-[3/4] bg-surface-container overflow-hidden">
                 <img
-                  src="https://lh3.googleusercontent.com/aida/ALJJyrBoe--HIcZSBCP_EDhl9Hae9lS1ceAxWs9kSKIkA6oxtNuEEbZKCjeim0CCxK4UUO3uk3WpsdUrvrngbZ9xJBPY_3dc4XNBbxJE7kXp8dTHEMybq3CKrEeg2brw2Zx0whrTcVs2GVM3uKikQWpsFJu_jrmCHd0T3uwJBwQn0w0g-rDFVMFImx6kQRhkhZu9L1Z22xJ86ydNlpUR18c5be1yr8XP8bHyhl7zHZ-Tp9B73cjmHU28ovH5roM"
+                  src={IMAGES.formaChair}
                   alt="Forma Lounge Chair"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom"
                 />
@@ -408,7 +409,7 @@ export default function OsloModularSofaPage() {
             >
               <div className="aspect-[3/4] bg-surface-container overflow-hidden">
                 <img
-                  src="https://lh3.googleusercontent.com/aida/ALJJyrBYg5k52DMisqCSLg1oV4uyWTGaIojG5o2xN86vZr4fs_JjWZbUbPflG9XaHkMevpyeCZW4FsPR6z7qDpZhZ15oe_2b5SI_1z-pC8Ggl7_Ernsaw7qYOSATsmF738mRTgI7-uKPbBXCnKW20TwcRKJxfrnZbDDPBSOCam-GqLM0kDjPRAM-49as_do5XcEbI-hY_BEd2FH_LGtBZetcZ3gvp07pj3pnM0m1hXQBvFlGqTVIYCK6SwOr"
+                  src={IMAGES.soraFloorLamp}
                   alt="Sora Brass Floor Lamp"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom"
                 />

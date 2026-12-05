@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { IMAGES } from "../lib/images";
 
 export default function CheckoutPage() {
   const [deliveryMethod, setDeliveryMethod] = useState<"white-glove" | "weekend">(
@@ -257,7 +258,7 @@ export default function CheckoutPage() {
           <div className="flex flex-col gap-4 border-b border-outline-variant pb-6">
             <div className="flex items-center gap-4">
               <img
-                src="https://lh3.googleusercontent.com/aida/ALJJyrDVM02faw4q-EdNC4k3rsg9iKXBsQgR0vhgpsXhy05OTBKycWsvwuMJxs7s-_izM6yWfS1o25DdGpGxpbpr1Ss84wOzRBAu-4Z3ym3bv7p7RD2BcHsp6I8toPpe48B6t3FX4Hm-pYULS2TiWDkUDdLfoaUD312aJ7L5Xmll-KCWmQsbLrRUjuPl48dpWakikKG4xRJOvT2IxnInrarafJ6rkOm2t8FHkaoyyp-gOsMPKnZAaB4osH8"
+                src={IMAGES.osloSofa}
                 alt="Oslo Modular Sofa"
                 className="w-16 h-20 object-cover bg-surface-container"
               />
@@ -275,7 +276,7 @@ export default function CheckoutPage() {
             </div>
             <div className="flex items-center gap-4">
               <img
-                src="https://lh3.googleusercontent.com/aida/ALJJyrBxJ1QB3yX1PHTgHtBGOxx170ks9ClY6nN_aKKqkAnP5ZmTGRmYMWek2PWmUhoLj-3BEpTqrGT5w1bd4J_P96-q6OhrVaZaq8x6m1VoERjaQLGcdiLI0tgSZ_VaEOUH0aVzgWQUaAogmSFYOXxI0JXsFhTr1OsWUkzOctCOgr2I0q3rt5fx5yaxIr-OxJaz9pG5EkAW-Hc59EF8PX6fiH74xdP_fh3fGdPRr6Zz8WKwL7tugmq9wWQM"
+                src={IMAGES.arcCoffeeTable}
                 alt="Arc Oak Coffee Table"
                 className="w-16 h-20 object-cover bg-surface-container"
               />
