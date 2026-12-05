@@ -1,0 +1,449 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oslo Modular Sofa — LUNDE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F7F3',
+        'soft-beige': '#EAE5DC',
+        'charcoal': '#252525',
+        'muted-taupe': '#A69B8B',
+        'white': '#FFFFFF',
+        'accent-olive': '#727763',
+        'olive-deep': '#5C614E',
+        'on-olive-deep': '#FFFFFF',
+        'primary': '#252525',
+        'on-primary': '#FFFFFF',
+        'secondary': '#727763',
+        'on-secondary': '#FFFFFF',
+        'surface': '#F8F7F3',
+        'surface-bright': '#FFFFFF',
+        'surface-container-low': '#F3F0EF',
+        'surface-container': '#EAE5DC',
+        'surface-container-high': '#E3E3D8',
+        'on-surface': '#252525',
+        'on-surface-variant': '#474746',
+        'outline': '#77786F',
+        'outline-variant': '#D1C5B4',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#444937',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '450ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;family=Poppins:wght@300;400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col antialiased pb-20 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-charcoal text-on-primary py-2.5 px-4 text-center">
+    <p data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest">
+      Complimentary shipping on orders above ₹25,000
+    </p>
+  </div>
+
+  <!-- Global Navigation Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 h-16 md:h-20 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <a href="../homepage/Homepage.html" class="font-headline text-headline-md tracking-wider text-on-surface">
+          <span data-design-text-token="headline-md">LUNDE</span>
+        </a>
+      </div>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">New Arrivals</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-olive-deep border-b border-olive-deep pb-0.5">Living</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Bedroom</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Dining</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Lighting</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Decor</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Collections</a>
+      </nav>
+
+      <div class="flex items-center gap-1 md:gap-2">
+        <a href="../living-collection/LivingCollection.html" aria-label="Search" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </a>
+        <a href="../about-us/AboutUs.html" aria-label="Account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">person</span>
+        </a>
+        <a href="../wishlist/Wishlist.html" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">favorite</span>
+        </a>
+        <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute top-1 right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-charcoal text-on-primary font-body text-label-sm tabular-nums">
+            <span id="bag-count" data-design-text-token="label-sm">2</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Breadcrumbs -->
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 pt-6 pb-6">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-label-sm text-on-surface-variant">
+        <a href="../homepage/Homepage.html" class="hover:text-on-surface">Home</a>
+        <span>/</span>
+        <a href="../living-collection/LivingCollection.html" class="hover:text-on-surface">Living Room</a>
+        <span>/</span>
+        <span class="text-on-surface">Oslo Modular Sofa</span>
+      </nav>
+    </div>
+
+    <!-- Product Hero: Gallery Left + Details Right -->
+    <section class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 pb-16 md:pb-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+      <!-- Left: Image Gallery -->
+      <div class="lg:col-span-7 flex flex-col gap-4">
+        <div class="relative aspect-[4/5] w-full bg-surface-container overflow-hidden">
+          <img id="main-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDVM02faw4q-EdNC4k3rsg9iKXBsQgR0vhgpsXhy05OTBKycWsvwuMJxs7s-_izM6yWfS1o25DdGpGxpbpr1Ss84wOzRBAu-4Z3ym3bv7p7RD2BcHsp6I8toPpe48B6t3FX4Hm-pYULS2TiWDkUDdLfoaUD312aJ7L5Xmll-KCWmQsbLrRUjuPl48dpWakikKG4xRJOvT2IxnInrarafJ6rkOm2t8FHkaoyyp-gOsMPKnZAaB4osH8" alt="Oslo Modular Sofa in Warm Ivory Bouclé" class="w-full h-full object-cover">
+          <span class="absolute bottom-4 right-4 bg-surface-bright/90 px-3 py-1.5 inline-flex items-center gap-1.5 font-body text-label-sm text-on-surface">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">zoom_in</span>
+            <span>Hover to zoom</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-3">
+          <button type="button" onclick="swapGallery(&#39;../../images/prod_oslo_sofa.jpg&#39;)" class="aspect-[4/5] bg-surface-container overflow-hidden border border-charcoal">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVM02faw4q-EdNC4k3rsg9iKXBsQgR0vhgpsXhy05OTBKycWsvwuMJxs7s-_izM6yWfS1o25DdGpGxpbpr1Ss84wOzRBAu-4Z3ym3bv7p7RD2BcHsp6I8toPpe48B6t3FX4Hm-pYULS2TiWDkUDdLfoaUD312aJ7L5Xmll-KCWmQsbLrRUjuPl48dpWakikKG4xRJOvT2IxnInrarafJ6rkOm2t8FHkaoyyp-gOsMPKnZAaB4osH8" alt="Front studio view" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="swapGallery(&#39;../../images/hero_living_room.jpg&#39;)" class="aspect-[4/5] bg-surface-container overflow-hidden border border-outline-variant hover:border-charcoal">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjZN5chSTHrFsqZVI7DJFBNaqPDQ_RO46Krd9TFA5c8T04uq3flFuauUFcmOuSIwSCKZFuw_Cz5tqiJLHlpNa9xniK5R8TkRmOZ7k3vHWp25oQGEXiPx-zfZ-euSuP0TJCCdn0aCIzsNYDyYGFEEQ9p78NEpUtazH8FFkvcBpXDbviioyiA64XS5YDdEDPhrQV5V3S7fOznmniXeaQm7TjZbl8C8Zsbnfdc5QhmiayBp-LjAxkybSWfg" alt="In living room lifestyle view" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="swapGallery(&#39;../../images/prod_oslo_sofa_detail.jpg&#39;)" class="aspect-[4/5] bg-surface-container overflow-hidden border border-outline-variant hover:border-charcoal">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlcONvWIZJqETJWvLO9wLGwYOuVATi69ZdhfoAHU5SamMr6YUg8JBUAb2bvNGzOpt6_NvgTfJayAoSxAIKU00vN8TMnWToGm7y376yCKMAUTRoSSi3uAirv76qhC3LmvkhVg6wmRJLzLZz68x3WnaX-NzlFLsMs-uiAsH0RVQOyWjYg7sCXurckmegdYFQXb5YEH5rYmuhGfgF-Kpj3EsZaEAjkGY4id9DeeWFQ2DJsy8dmzdjPb1JrQ8LjTRi" alt="Bouclé fabric and oak joinery detail" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="swapGallery(&#39;../../images/cat_sofas.jpg&#39;)" class="aspect-[4/5] bg-surface-container overflow-hidden border border-outline-variant hover:border-charcoal">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrANfAWgj3Dhtp5RkcT66rBTpJsVh1SoBPh9AnYg9Vr1WL3HB8CpxTSWQND4bn4P46jUI1jQ4DRLH7m8-d2wOA02HQvSFeQ_rcQH-GUMF5bu0S08OF60MurH_o6HVh-55LrJOTsi3wlICgfFk4h0e3xYrUhScoYpqYqIgznBpHWpooarnixryhNBvjOfrDUpeuS0LNxmDer0KJWV7z0C5Oq1DUyGtG7HbchISBMFhEeH1_-G" alt="Side angle configuration" class="w-full h-full object-cover">
+          </button>
+        </div>
+      </div>
+
+      <!-- Right: Configuration & Purchase -->
+      <div class="lg:col-span-5 flex flex-col gap-6">
+        <div class="flex flex-col gap-2 border-b border-outline-variant pb-6">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Sofas &amp; Sectionals</span>
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface">Oslo Modular Sofa</h1>
+          <div class="flex items-center justify-between pt-2">
+            <span data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface tabular-nums">₹89,999</span>
+            <div class="flex items-center gap-1.5 font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-olive-deep" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="tabular-nums">4.9</span>
+              <span class="text-on-surface-variant">(42 reviews)</span>
+            </div>
+          </div>
+        </div>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Designed with low architectural proportions and deep feather-wrapped cushions, the Oslo Modular Sofa rests on a recessed solid European oak plinth for a calm, grounded silhouette.
+        </p>
+
+        <!-- Color Swatches -->
+        <div class="flex flex-col gap-3">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Color: <strong id="color-label" class="font-medium">Warm Ivory Bouclé</strong></span>
+          <div class="flex items-center gap-3">
+            <button type="button" onclick="selectColor(this, &#39;Warm Ivory Bouclé&#39;)" aria-label="Warm Ivory Bouclé" class="w-8 h-8 rounded-full bg-warm-ivory border-2 border-charcoal"></button>
+            <button type="button" onclick="selectColor(this, &#39;Soft Sand Linen&#39;)" aria-label="Soft Sand Linen" class="w-8 h-8 rounded-full bg-soft-beige border border-outline-variant"></button>
+            <button type="button" onclick="selectColor(this, &#39;Muted Taupe Weave&#39;)" aria-label="Muted Taupe Weave" class="w-8 h-8 rounded-full bg-muted-taupe border border-outline-variant"></button>
+            <button type="button" onclick="selectColor(this, &#39;Olive Moss Wool&#39;)" aria-label="Olive Moss Wool" class="w-8 h-8 rounded-full bg-accent-olive border border-outline-variant"></button>
+          </div>
+        </div>
+
+        <!-- Material Selection -->
+        <div class="flex flex-col gap-3">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Base Finish</span>
+          <div class="grid grid-cols-2 gap-3">
+            <button type="button" class="py-2.5 px-4 border border-charcoal bg-surface-bright font-body text-body-md text-on-surface">Natural European Oak</button>
+            <button type="button" class="py-2.5 px-4 border border-outline-variant bg-transparent font-body text-body-md text-on-surface-variant hover:border-charcoal">Smoked Walnut</button>
+          </div>
+        </div>
+
+        <!-- Dimensions -->
+        <div class="bg-soft-beige/60 p-4 flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Dimensions</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">240W × 98D × 74H cm</span>
+        </div>
+
+        <!-- Quantity & Primary CTAs -->
+        <div class="flex flex-col gap-3 pt-2">
+          <div class="flex items-center gap-4">
+            <div class="inline-flex items-center border border-outline-variant bg-surface-bright">
+              <button type="button" onclick="changeQty(-1)" aria-label="Decrease quantity" class="w-11 h-12 flex items-center justify-center text-on-surface hover:bg-soft-beige">−</button>
+              <span id="pdp-qty" class="w-10 text-center font-body text-body-md tabular-nums">1</span>
+              <button type="button" onclick="changeQty(1)" aria-label="Increase quantity" class="w-11 h-12 flex items-center justify-center text-on-surface hover:bg-soft-beige">+</button>
+            </div>
+            <button type="button" onclick="addToCart()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 bg-primary text-on-primary h-12 font-body text-label-lg uppercase tracking-wider hover:bg-olive-deep transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </div>
+          <a href="../checkout/Checkout.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full h-12 inline-flex items-center justify-center border border-charcoal text-on-surface font-body text-label-lg uppercase tracking-wider hover:bg-charcoal hover:text-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Buy Now</span>
+          </a>
+        </div>
+
+        <!-- Delivery Availability Checker (PIN code) -->
+        <div class="border-t border-outline-variant pt-6 flex flex-col gap-3">
+          <label for="pincode" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Check Delivery Availability</label>
+          <div class="flex gap-2">
+            <input id="pincode" type="text" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit PIN code (e.g. 400001)" class="flex-1 bg-surface-bright border border-outline-variant px-4 py-2.5 rounded-none font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-charcoal focus:ring-0">
+            <button type="button" onclick="checkPin()" class="px-5 py-2.5 border border-charcoal font-body text-label-lg uppercase tracking-wider text-on-surface hover:bg-charcoal hover:text-on-primary transition-colors duration-state-change">Check</button>
+          </div>
+          <p id="pin-result" class="font-body text-body-md text-olive-deep hidden">Complimentary white-glove delivery available in 5–7 business days.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Below Main Section: Specifications, Craftsmanship, Shipping, Reviews, FAQs -->
+    <section class="border-t border-outline-variant bg-soft-beige/40 py-16 md:py-20">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="flex flex-col gap-3">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Product Specifications</h2>
+          <dl class="flex flex-col gap-2 font-body text-body-md text-on-surface-variant pt-2">
+            <div class="flex justify-between border-b border-outline-variant py-2"><dt>Seat Height</dt><dd class="tabular-nums text-on-surface">41 cm</dd></div>
+            <div class="flex justify-between border-b border-outline-variant py-2"><dt>Seat Depth</dt><dd class="tabular-nums text-on-surface">64 cm</dd></div>
+            <div class="flex justify-between border-b border-outline-variant py-2"><dt>Frame</dt><dd class="text-on-surface">FSC Kiln-Dried Beech &amp; Oak</dd></div>
+            <div class="flex justify-between border-b border-outline-variant py-2"><dt>Weight</dt><dd class="tabular-nums text-on-surface">78 kg</dd></div>
+          </dl>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Materials &amp; Craftsmanship</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-2 text-pretty">
+            Upholstered in 650gsm Belgian cotton-linen bouclé with a Martindale rub count of 65,000. Cushions combine high-resilience CertiPUR foam with ethically sourced duck down chambers.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Shipping &amp; Care</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-2 text-pretty">
+            Includes complimentary white-glove delivery, in-room placement, and packaging removal across major Indian cities. 14-day home trial and 10-year structural warranty.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & FAQ -->
+    <section class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-16 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-6 flex flex-col gap-6">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Customer Reviews (42)</h2>
+        <div class="border-t border-outline-variant pt-5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-title-md text-on-surface">Meera Kapoor — Mumbai</span>
+            <span class="font-body text-label-sm text-on-surface-variant">Verified Buyer</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            “The proportions are effortlessly architectural. The bouclé feels substantial yet soft, and the oak plinth gives the whole living room a warm anchor.”
+          </p>
+        </div>
+        <div class="border-t border-outline-variant pt-5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-title-md text-on-surface">Rohan Deshmukh — Bengaluru</span>
+            <span class="font-body text-label-sm text-on-surface-variant">Verified Buyer</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            “Delivery team assembled it in twenty minutes. Supportive enough for reading, deep enough to lounge.”
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 flex flex-col gap-6">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Frequently Asked Questions</h2>
+        <details class="border-t border-outline-variant pt-4" open>
+          <summary class="font-body text-title-md text-on-surface cursor-pointer">Are the cushion covers removable?</summary>
+          <p class="font-body text-body-md text-on-surface-variant pt-2">Yes, all seat and back cushion covers feature concealed zippers for professional dry cleaning.</p>
+        </details>
+        <details class="border-t border-outline-variant pt-4">
+          <summary class="font-body text-title-md text-on-surface cursor-pointer">Can I order fabric swatches before purchasing?</summary>
+          <p class="font-body text-body-md text-on-surface-variant pt-2">Complimentary material swatch kits are dispatched within 48 hours upon request.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="border-t border-outline-variant py-16 md:py-20">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mb-10">Pairs Well With</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+          <a href="../product-details/OsloModularSofa.html" class="group flex flex-col gap-3">
+            <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxJ1QB3yX1PHTgHtBGOxx170ks9ClY6nN_aKKqkAnP5ZmTGRmYMWek2PWmUhoLj-3BEpTqrGT5w1bd4J_P96-q6OhrVaZaq8x6m1VoERjaQLGcdiLI0tgSZ_VaEOUH0aVzgWQUaAogmSFYOXxI0JXsFhTr1OsWUkzOctCOgr2I0q3rt5fx5yaxIr-OxJaz9pG5EkAW-Hc59EF8PX6fiH74xdP_fh3fGdPRr6Zz8WKwL7tugmq9wWQM" alt="Arc Oak Coffee Table" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom">
+            </div>
+            <div class="flex justify-between items-start gap-2">
+              <span class="font-body text-title-md text-on-surface">Arc Oak Coffee Table</span>
+              <span class="font-body text-title-md text-on-surface tabular-nums">₹18,500</span>
+            </div>
+          </a>
+          <a href="../product-details/OsloModularSofa.html" class="group flex flex-col gap-3">
+            <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoe--HIcZSBCP_EDhl9Hae9lS1ceAxWs9kSKIkA6oxtNuEEbZKCjeim0CCxK4UUO3uk3WpsdUrvrngbZ9xJBPY_3dc4XNBbxJE7kXp8dTHEMybq3CKrEeg2brw2Zx0whrTcVs2GVM3uKikQWpsFJu_jrmCHd0T3uwJBwQn0w0g-rDFVMFImx6kQRhkhZu9L1Z22xJ86ydNlpUR18c5be1yr8XP8bHyhl7zHZ-Tp9B73cjmHU28ovH5roM" alt="Forma Lounge Chair" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom">
+            </div>
+            <div class="flex justify-between items-start gap-2">
+              <span class="font-body text-title-md text-on-surface">Forma Lounge Chair</span>
+              <span class="font-body text-title-md text-on-surface tabular-nums">₹34,999</span>
+            </div>
+          </a>
+          <a href="../product-details/OsloModularSofa.html" class="group flex flex-col gap-3 col-span-2 md:col-span-1">
+            <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYg5k52DMisqCSLg1oV4uyWTGaIojG5o2xN86vZr4fs_JjWZbUbPflG9XaHkMevpyeCZW4FsPR6z7qDpZhZ15oe_2b5SI_1z-pC8Ggl7_Ernsaw7qYOSATsmF738mRTgI7-uKPbBXCnKW20TwcRKJxfrnZbDDPBSOCam-GqLM0kDjPRAM-49as_do5XcEbI-hY_BEd2FH_LGtBZetcZ3gvp07pj3pnM0m1hXQBvFlGqTVIYCK6SwOr" alt="Sora Brass Floor Lamp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom">
+            </div>
+            <div class="flex justify-between items-start gap-2">
+              <span class="font-body text-title-md text-on-surface">Sora Brass Floor Lamp</span>
+              <span class="font-body text-title-md text-on-surface tabular-nums">₹14,900</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Mobile Add to Cart Bar -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-bright border-t border-outline-variant px-5 py-3 flex items-center justify-between gap-4">
+    <div>
+      <p class="font-body text-label-sm text-on-surface-variant">Oslo Modular Sofa</p>
+      <p class="font-body text-title-md text-on-surface tabular-nums">₹89,999</p>
+    </div>
+    <button type="button" onclick="addToCart()" class="bg-primary text-on-primary px-6 py-3 font-body text-label-lg uppercase tracking-wider">Add to Cart</button>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="bg-soft-beige border-t border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-12 md:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-outline-variant">
+        <div class="md:col-span-4 flex flex-col gap-4">
+          <a href="../homepage/Homepage.html" class="font-headline text-headline-md tracking-wider text-on-surface">LUNDE</a>
+          <p class="font-body text-body-md text-on-surface-variant max-w-xs">Architectural Scandinavian furniture crafted for calm, contemporary living.</p>
+        </div>
+        <div class="md:col-span-5 grid grid-cols-2 gap-6">
+          <div class="flex flex-col gap-3">
+            <a href="../about-us/AboutUs.html" class="font-body text-body-md text-on-surface">About Us</a>
+            <a href="../about-us/AboutUs.html" class="font-body text-body-md text-on-surface">Contact</a>
+            <a href="../living-collection/LivingCollection.html" class="font-body text-body-md text-on-surface">Shipping &amp; Returns</a>
+          </div>
+          <div class="flex flex-col gap-3">
+            <a href="../product-details/OsloModularSofa.html" class="font-body text-body-md text-on-surface">FAQs</a>
+            <a href="../about-us/AboutUs.html" class="font-body text-body-md text-on-surface">Privacy Policy</a>
+            <a href="../about-us/AboutUs.html" class="font-body text-body-md text-on-surface">Terms &amp; Conditions</a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex md:justify-end items-start gap-4">
+          <a href="#instagram" aria-label="Instagram" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-bright">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="#pinterest" aria-label="Pinterest" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-bright">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 20l4-9"></path><path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7"></path></svg>
+          </a>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-label-sm text-on-surface-variant">© 2026 LUNDE Studio. All rights reserved.</p>
+        <p class="font-body text-label-sm text-on-surface-variant">Mumbai · Bengaluru · New Delhi</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-20 lg:bottom-6 right-6 z-50 bg-charcoal text-on-primary px-6 py-3.5 font-body text-body-md">Added to bag</div>
+
+  <script>
+    let qty = 1;
+    let bagCount = 2;
+    function swapGallery(src) { document.getElementById('main-product-img').src = src; }
+    function selectColor(btn, label) {
+      document.getElementById('color-label').textContent = label;
+      btn.parentElement.querySelectorAll('button').forEach(b => { b.classList.remove('border-2', 'border-charcoal'); b.classList.add('border', 'border-outline-variant'); });
+      btn.classList.remove('border', 'border-outline-variant');
+      btn.classList.add('border-2', 'border-charcoal');
+    }
+    function changeQty(delta) {
+      qty = Math.max(1, qty + delta);
+      document.getElementById('pdp-qty').textContent = String(qty);
+    }
+    function addToCart() {
+      bagCount += qty;
+      document.getElementById('bag-count').textContent = String(bagCount);
+      const toast = document.getElementById('toast');
+      toast.textContent = `Added ${qty} × Oslo Modular Sofa to bag`;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+    function checkPin() {
+      const val = document.getElementById('pincode').value.trim();
+      const res = document.getElementById('pin-result');
+      res.classList.remove('hidden');
+      res.textContent = val.length === 6 ? `Complimentary white-glove delivery to ${val} in 5–7 business days.` : 'Please enter a valid 6-digit PIN code.';
+    }
+  </script>
+
+
+</body></html>

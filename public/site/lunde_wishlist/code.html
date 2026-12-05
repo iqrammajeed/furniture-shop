@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist — LUNDE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F7F3',
+        'soft-beige': '#EAE5DC',
+        'charcoal': '#252525',
+        'muted-taupe': '#A69B8B',
+        'white': '#FFFFFF',
+        'accent-olive': '#727763',
+        'olive-deep': '#5C614E',
+        'on-olive-deep': '#FFFFFF',
+        'primary': '#252525',
+        'on-primary': '#FFFFFF',
+        'secondary': '#727763',
+        'on-secondary': '#FFFFFF',
+        'surface': '#F8F7F3',
+        'surface-bright': '#FFFFFF',
+        'surface-container-low': '#F3F0EF',
+        'surface-container': '#EAE5DC',
+        'surface-container-high': '#E3E3D8',
+        'on-surface': '#252525',
+        'on-surface-variant': '#474746',
+        'outline': '#77786F',
+        'outline-variant': '#D1C5B4',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#444937',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '450ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;family=Poppins:wght@300;400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-charcoal text-on-primary py-2.5 px-4 text-center">
+    <p data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest">
+      Complimentary shipping on orders above ₹25,000
+    </p>
+  </div>
+
+  <!-- Global Navigation Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 h-16 md:h-20 flex items-center justify-between gap-4">
+      <a href="../homepage/Homepage.html" class="font-headline text-headline-md tracking-wider text-on-surface">
+        <span data-design-text-token="headline-md">LUNDE</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">New Arrivals</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Living</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Bedroom</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Dining</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Lighting</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Decor</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Collections</a>
+      </nav>
+
+      <div class="flex items-center gap-1 md:gap-2">
+        <a href="../wishlist/Wishlist.html" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-soft-beige text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+        </a>
+        <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute top-1 right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-charcoal text-on-primary font-body text-label-sm tabular-nums">
+            <span id="bag-count" data-design-text-token="label-sm">2</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-5 md:px-10 lg:px-16 py-10 md:py-16">
+    <div class="flex items-baseline justify-between border-b border-outline-variant pb-6 mb-10">
+      <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface">Saved Wishlist</h1>
+      <span class="font-body text-body-md text-on-surface-variant tabular-nums">3 saved pieces</span>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+      <!-- Saved 1 -->
+      <article class="flex flex-col justify-between gap-4 h-full">
+        <div class="flex flex-col gap-3">
+          <div class="relative aspect-[3/4] w-full bg-surface-container overflow-hidden">
+            <a href="../product-details/OsloModularSofa.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoe--HIcZSBCP_EDhl9Hae9lS1ceAxWs9kSKIkA6oxtNuEEbZKCjeim0CCxK4UUO3uk3WpsdUrvrngbZ9xJBPY_3dc4XNBbxJE7kXp8dTHEMybq3CKrEeg2brw2Zx0whrTcVs2GVM3uKikQWpsFJu_jrmCHd0T3uwJBwQn0w0g-rDFVMFImx6kQRhkhZu9L1Z22xJ86ydNlpUR18c5be1yr8XP8bHyhl7zHZ-Tp9B73cjmHU28ovH5roM" alt="Forma Lounge Chair" class="w-full h-full object-cover">
+            </a>
+            <button type="button" onclick="this.closest(&#39;article&#39;).remove()" aria-label="Remove from wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright text-on-surface flex items-center justify-center hover:bg-soft-beige">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <a href="../product-details/OsloModularSofa.html" class="font-body text-title-md text-on-surface hover:underline">Forma Lounge Chair</a>
+              <p class="font-body text-label-sm text-olive-deep pt-0.5">In Stock · Ready to Ship</p>
+            </div>
+            <span class="font-body text-title-md text-on-surface tabular-nums">₹34,999</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="moveToCart(&#39;Forma Lounge Chair&#39;)" class="flex-1 py-3 bg-primary text-on-primary font-body text-label-lg uppercase tracking-wider hover:bg-olive-deep transition-colors duration-state-change">Move to Cart</button>
+        </div>
+      </article>
+
+      <!-- Saved 2 -->
+      <article class="flex flex-col justify-between gap-4 h-full">
+        <div class="flex flex-col gap-3">
+          <div class="relative aspect-[3/4] w-full bg-surface-container overflow-hidden">
+            <a href="../product-details/OsloModularSofa.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9mwzK62rMDLjpLdviyu780OtrqSe94yLj9nSRBanlGSPa2WQGmzBARzfRh7LkNRUD8qgSRAP_9qiFHqRHRk7QV3PWrAuKC3PhYN2I-8ji4Rb7PGlZu_ICXz0lcgpjoM1utJVoN_einSm4h7VBNQeQBfuzE1hx6eP50rgNpx6xw3EPAlslSm-DIWV1LVh5BdJa0V--S3gOMfm6bs9DzifqeoYhV26WMZSCuVsSFefSAjCbbFcNP53rkchieFg" alt="Atelier Dining Table" class="w-full h-full object-cover">
+            </a>
+            <button type="button" onclick="this.closest(&#39;article&#39;).remove()" aria-label="Remove from wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright text-on-surface flex items-center justify-center hover:bg-soft-beige">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <a href="../product-details/OsloModularSofa.html" class="font-body text-title-md text-on-surface hover:underline">Atelier Dining Table</a>
+              <p class="font-body text-label-sm text-on-surface-variant pt-0.5">Made to Order · 3–4 Weeks</p>
+            </div>
+            <span class="font-body text-title-md text-on-surface tabular-nums">₹65,000</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="moveToCart(&#39;Atelier Dining Table&#39;)" class="flex-1 py-3 bg-primary text-on-primary font-body text-label-lg uppercase tracking-wider hover:bg-olive-deep transition-colors duration-state-change">Move to Cart</button>
+        </div>
+      </article>
+
+      <!-- Saved 3 -->
+      <article class="flex flex-col justify-between gap-4 h-full">
+        <div class="flex flex-col gap-3">
+          <div class="relative aspect-[3/4] w-full bg-surface-container overflow-hidden">
+            <a href="../product-details/OsloModularSofa.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYg5k52DMisqCSLg1oV4uyWTGaIojG5o2xN86vZr4fs_JjWZbUbPflG9XaHkMevpyeCZW4FsPR6z7qDpZhZ15oe_2b5SI_1z-pC8Ggl7_Ernsaw7qYOSATsmF738mRTgI7-uKPbBXCnKW20TwcRKJxfrnZbDDPBSOCam-GqLM0kDjPRAM-49as_do5XcEbI-hY_BEd2FH_LGtBZetcZ3gvp07pj3pnM0m1hXQBvFlGqTVIYCK6SwOr" alt="Sora Brass Floor Lamp" class="w-full h-full object-cover">
+            </a>
+            <button type="button" onclick="this.closest(&#39;article&#39;).remove()" aria-label="Remove from wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright text-on-surface flex items-center justify-center hover:bg-soft-beige">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <a href="../product-details/OsloModularSofa.html" class="font-body text-title-md text-on-surface hover:underline">Sora Brass Floor Lamp</a>
+              <p class="font-body text-label-sm text-olive-deep pt-0.5">In Stock · Ready to Ship</p>
+            </div>
+            <span class="font-body text-title-md text-on-surface tabular-nums">₹14,900</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="moveToCart(&#39;Sora Brass Floor Lamp&#39;)" class="flex-1 py-3 bg-primary text-on-primary font-body text-label-lg uppercase tracking-wider hover:bg-olive-deep transition-colors duration-state-change">Move to Cart</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="bg-soft-beige border-t border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-body text-label-sm text-on-surface-variant">© 2026 LUNDE Studio. All rights reserved.</p>
+      <div class="flex items-center gap-6 font-body text-label-sm text-on-surface">
+        <a href="../about-us/AboutUs.html">About Us</a>
+        <a href="../living-collection/LivingCollection.html">Collection</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 bg-charcoal text-on-primary px-6 py-3.5 font-body text-body-md">Moved to cart</div>
+  <script>
+    let bagCount = 2;
+    function moveToCart(name) {
+      bagCount += 1;
+      document.getElementById('bag-count').textContent = String(bagCount);
+      const t = document.getElementById('toast');
+      t.textContent = `${name} moved to shopping bag`;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+  </script>
+
+
+</body></html>

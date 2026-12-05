@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — LUNDE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F7F3',
+        'soft-beige': '#EAE5DC',
+        'charcoal': '#252525',
+        'muted-taupe': '#A69B8B',
+        'white': '#FFFFFF',
+        'accent-olive': '#727763',
+        'olive-deep': '#5C614E',
+        'on-olive-deep': '#FFFFFF',
+        'primary': '#252525',
+        'on-primary': '#FFFFFF',
+        'secondary': '#727763',
+        'on-secondary': '#FFFFFF',
+        'surface': '#F8F7F3',
+        'surface-bright': '#FFFFFF',
+        'surface-container-low': '#F3F0EF',
+        'surface-container': '#EAE5DC',
+        'surface-container-high': '#E3E3D8',
+        'on-surface': '#252525',
+        'on-surface-variant': '#474746',
+        'outline': '#77786F',
+        'outline-variant': '#D1C5B4',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#444937',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '450ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;family=Poppins:wght@300;400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-charcoal text-on-primary py-2.5 px-4 text-center">
+    <p data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest">
+      Complimentary shipping on orders above ₹25,000
+    </p>
+  </div>
+
+  <!-- Global Navigation Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 h-16 md:h-20 flex items-center justify-between gap-4">
+      <a href="../homepage/Homepage.html" class="font-headline text-headline-md tracking-wider text-on-surface">
+        <span data-design-text-token="headline-md">LUNDE</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">New Arrivals</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Living</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Bedroom</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Dining</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Lighting</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Decor</a>
+        <a href="../living-collection/LivingCollection.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-olive-deep">Collections</a>
+      </nav>
+
+      <div class="flex items-center gap-1 md:gap-2">
+        <a href="../wishlist/Wishlist.html" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">favorite</span>
+        </a>
+        <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-soft-beige">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute top-1 right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-charcoal text-on-primary font-body text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">2</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Editorial Masthead -->
+    <section class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 pt-14 md:pt-24 pb-12">
+      <div class="max-w-3xl flex flex-col gap-6">
+        <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-olive-deep">Our Philosophy</span>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+          Architecture for everyday quiet.
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+          Founded in 2019, LUNDE designs contemporary furniture rooted in Scandinavian proportion, honest joinery, and natural materials that soften with age.
+        </p>
+      </div>
+    </section>
+
+    <!-- Wide Architectural Photograph -->
+    <section class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 pb-16 md:pb-24">
+      <div class="aspect-[16/9] w-full bg-surface-container overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBr6WFfVkQaFRmsaHKw1hmQgCUALZdV1aKCTyqz2KR9giXO0cLoCbKvnWfo3dcW7B2XJFIf09Cq6RCHd8g9_DOwOqBFO3E18tgg9sNalaqVfBetLyCmaRCQGM5dFh5ZIfEC5Ba0s68huY7-CwXRTysh14jGFwJsBRcnU3TtmKZoilyXQwz3DYtEKlts4PcVtxUDzeJ_i3O_aKxGupbHt_5NGHEVO8caSO1KTUPnGC7BORI4b6zEZA" alt="LUNDE architectural furniture design studio and showroom" class="w-full h-full object-cover">
+      </div>
+    </section>
+
+    <!-- Design Principles -->
+    <section class="bg-soft-beige/60 py-16 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16">
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface mb-12">Design Principles</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div class="flex flex-col gap-3 border-t border-outline-variant pt-6">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Restrained Proportion</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">We remove every decorative flourish until only structural clarity and tactile comfort remain.</p>
+          </div>
+          <div class="flex flex-col gap-3 border-t border-outline-variant pt-6">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Honest Craftsmanship</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">Mortise-and-tenon oak joinery and hand-tailored upholstery built to outlast seasonal trends.</p>
+          </div>
+          <div class="flex flex-col gap-3 border-t border-outline-variant pt-6">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Traceable Materials</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">100% FSC-certified timber, OEKO-TEX® certified Belgian linens, and zero-VOC natural oil finishes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials & Sustainability Split -->
+    <section class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-6 aspect-[3/4] bg-surface-container overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeYG5a6jAfb_HmInaKL4HoPaDvV_wpsDhmyH1yyHeDH_uvycakb4_w3NLWJPTfB3dBn354vNOgQdKB_TIPuO3d2RSEURnOZ_hkKBiMgF15qfXyktV6YmtwbKkUJiTCC9JdwIevSZAJqr1TdKR1c4_3dUIiSbOh_v0WeXj0P_JnHFwNJP7DB-NPPR2zTovS8X3D35eM0_JhKjKfDiB3xAKEzQxnFxWz2bBCl9Gi_6OtWg4Z2sc2qnMixQ" alt="Natural oak and linen interior composition" class="w-full h-full object-cover">
+      </div>
+      <div class="lg:col-span-6 flex flex-col gap-6">
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface">Materials &amp; Sustainability</h2>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+          Every LUNDE piece begins in sustainably managed European forests and family-run weaving mills. By producing in small batches and offering replaceable cushion covers, we extend the life of each object across decades.
+        </p>
+        <div class="border-t border-outline-variant pt-6 flex flex-col gap-2">
+          <h3 class="font-body text-title-lg text-on-surface">Our Mission</h3>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            To bring calm, architectural permanence to modern Indian homes through objects crafted with care.
+          </p>
+        </div>
+        <div class="pt-2">
+          <a href="../living-collection/LivingCollection.html" class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-3.5 font-body text-label-lg uppercase tracking-wider hover:bg-olive-deep transition-colors duration-state-change">Explore the Collection</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-soft-beige border-t border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-body text-label-sm text-on-surface-variant">© 2026 LUNDE Studio. All rights reserved.</p>
+      <div class="flex items-center gap-6 font-body text-label-sm text-on-surface">
+        <a href="../homepage/Homepage.html">Home</a>
+        <a href="../living-collection/LivingCollection.html">Living Collection</a>
+        <a href="../wishlist/Wishlist.html">Wishlist</a>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>
